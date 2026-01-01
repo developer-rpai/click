@@ -58,7 +58,7 @@ However, if you don't pass in the function argument name, then Click will try to
 More formally, Click will try to infer the function argument name by:
 
 1. If a positional argument name does not have a prefix, it is chosen.
-2. If a positional argument name starts with with two dashes, the first one given is chosen.
+2. If a positional argument name starts with two dashes, the first one given is chosen.
 3. The first positional argument prefixed with one dash is chosen otherwise.
 
 The chosen positional argument is converted to lower case, up to two dashes are removed from the beginning, and other dashes are converted to underscores to get the function argument name.
